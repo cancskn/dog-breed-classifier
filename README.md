@@ -6,4 +6,4 @@ A Convolutional Neural Network (CNN) is trained on dog images to learn visual fe
 
 Example prediction results are shown below:
 
-![Example predictions](top-10.png)
+![Example predictions](images/top-10.png)
